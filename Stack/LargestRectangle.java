@@ -3,7 +3,7 @@ import java.util.*;
 import java.util.Stack;
 public class LargestRectangle {
         public static void main(String[] args) {
-        int[] heights = {2, 1, 5, 6, 2, 3};
+        int[] heights = {2, 1, 5, 6, 2,4};
         Stack<Integer> st = new Stack<>();
         int maxArea = 0;
         int n = heights.length;
