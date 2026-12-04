@@ -29,7 +29,7 @@ public class PostfixEvaluation {
         return st.pop();
     }
     public static void main(String[] args) {
-        String exp = "5 3 + 2 *";
+        String exp = "5 + 2 *";
         System.out.println("Answer: " + evaluate(exp));
     }
 }
